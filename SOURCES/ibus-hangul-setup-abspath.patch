@@ -8,11 +8,11 @@ Partially 8d3735e4, which installs ibus-setup-hangul under bindir.
  src/engine.c | 13 +++++++++++--
  1 file changed, 11 insertions(+), 2 deletions(-)
 
-diff --git a/src/engine.c b/src/engine.c
-index 602f073..e918a15 100644
---- a/src/engine.c
-+++ b/src/engine.c
-@@ -1201,10 +1201,19 @@ ibus_hangul_engine_property_activate (IBusEngine    *engine,
+Index: ibus-hangul-1.4.2/src/engine.c
+===================================================================
+--- ibus-hangul-1.4.2.orig/src/engine.c
++++ ibus-hangul-1.4.2/src/engine.c
+@@ -1262,10 +1262,19 @@ ibus_hangul_engine_property_activate (IB
      if (strcmp(prop_name, "setup") == 0) {
          GError *error = NULL;
          gchar *argv[2] = { NULL, };
@@ -31,9 +31,6 @@ index 602f073..e918a15 100644
 +        g_spawn_async (NULL, argv, NULL, 0, NULL, NULL, NULL, &error);
 +
 +        g_free(path);
-     } else if (strcmp(prop_name, "hanja_mode") == 0) {
+     } else if (strcmp(prop_name, "hangul_mode") == 0) {
          IBusHangulEngine *hangul = (IBusHangulEngine *) engine;
  
--- 
-1.8.3.1
-
