@@ -3,7 +3,7 @@
 
 Name:       ibus-hangul
 Version:    1.5.1
-Release:    5%{?dist}
+Release:    6%{?dist}
 Summary:    The Hangul engine for IBus input platform
 License:    GPLv2+
 Group:      System Environment/Libraries
@@ -114,6 +114,10 @@ desktop-file-validate ${RPM_BUILD_ROOT}%{_datadir}/applications/ibus-setup-hangu
 %{_datadir}/icons/hicolor/*/apps/*
 
 %changelog
+* Mon Jun  8 2020 Peng Wu <pwu@redhat.com> - 1.5.1-6
+- Rebuild for RHEL 8.3
+- Resolves: #1661079
+
 * Tue Dec  3 2019 Peng Wu <pwu@redhat.com> - 1.5.1-5
 - Fixes reset signal
 - Add ibus-hangul-fixes-reset-signal.patch
